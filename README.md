@@ -2,6 +2,8 @@
 
 Eski **bernacagil.com** sitesinin 18 Eylül 2018 tarihli yedeğinden (`backup-9.18.2018_14-16-16_bernacagil.tar.gz`) kurtarılan içerikle hazırlanmış, [Vercel](https://vercel.com)'de yayınlanabilen bağımsız statik düğün davetiyesi sitesi.
 
+**Canlı:** <https://bernacagil.vercel.app>
+
 ![Site önizleme](docs/onizleme.jpg)
 
 ## İçerik
